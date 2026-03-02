@@ -1,0 +1,5 @@
+{
+  "name": "MathMind",
+  "description": "A math learning assistant with AI, concept mapping, and natural language to LaTeX conversion.",
+  "requestFramePermissions": []
+}
